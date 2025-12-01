@@ -1,0 +1,65 @@
+# Store Rating App - FullStack Intern Coding Challenge
+
+## Project Overview
+This web application allows users to submit ratings for stores registered on the platform. Ratings range from 1 to 5. The app implements role-based access for three types of users:
+
+- **System Administrator**
+- **Normal User**
+- **Store Owner**
+
+---
+
+## Tech Stack
+
+**Backend:** Node.js + Express.js + Sequelize  
+**Database:** PostgreSQL  
+**Frontend:** React.js  
+**Authentication:** JWT (JSON Web Tokens)  
+**Other:** bcrypt, cors, dotenv  
+
+---
+
+## Features
+
+### System Administrator
+- Add new stores, normal users, and admin users.
+- Dashboard displaying:
+  - Total number of users
+  - Total number of stores
+  - Total number of submitted ratings
+- View and filter all users and stores
+- View details of individual users and store ratings
+- Log out functionality
+
+### Normal User
+- Sign up and log in
+- Update password
+- View list of all stores
+- Search stores by Name or Address
+- Submit and modify ratings (1-5)
+- Log out
+
+### Store Owner
+- Log in and update password
+- View users who submitted ratings for their store
+- See average rating of their store
+- Log out
+
+---
+
+## Form Validations
+- **Name:** 20–60 characters  
+- **Address:** Maximum 400 characters  
+- **Password:** 8–16 characters, at least one uppercase letter and one special character  
+- **Email:** Must follow standard email validation  
+
+---
+
+## Installation and Setup
+
+### Backend
+```bash
+cd store_rating_app/backend
+npm install
+# create a .env file based on .env.example
+node app.js          # or npx nodemon app.js for development
